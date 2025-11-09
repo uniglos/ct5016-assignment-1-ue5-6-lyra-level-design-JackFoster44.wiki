@@ -5,3 +5,5 @@ Once the mode had been completed I needed to create both an environment concept 
 
 The first step for my level design was to come up with a setting. After playing some games on a variety of different platforms and genres I decided on a more modern realistic setting with the setting of the map being contained between a number of skyscrapers in a city.
 [Level Design Moodboard](https://www.behance.net/gallery/238241445/Level-design-moodboard)
+
+Once the mood-board had been created I then needed to create the layout of the map with node-mapping. Due to the nature of the game-mode the map would be required to be made symmetrical in order to remove any favouritism for either team.
