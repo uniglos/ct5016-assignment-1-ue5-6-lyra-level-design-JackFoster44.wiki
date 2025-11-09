@@ -7,3 +7,4 @@ The first step for my level design was to come up with a setting. After playing 
 [Level Design Moodboard](https://www.behance.net/gallery/238241445/Level-design-moodboard)
 
 Once the mood-board had been created I then needed to create the layout of the map with node-mapping. Due to the nature of the game-mode the map would be required to be made symmetrical in order to remove any favouritism for either team.
+<img width="1484" height="838" alt="nodemap" src="https://github.com/user-attachments/assets/cfb97263-b398-44c5-afff-51d43373e433" />
