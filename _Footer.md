@@ -5,6 +5,7 @@ Once the mode had been completed I needed to create both an environment concept 
 
 The first step for my level design was to come up with a setting. After playing some games on a variety of different platforms and genres I decided on a more modern realistic setting with the setting of the map being contained between a number of skyscrapers in a city.
 [Level Design Moodboard](https://www.behance.net/gallery/238241445/Level-design-moodboard)
+I decided on the theming of my level after remembering a level from an old mobile game called 'pixel gun 3D' with the level being called 'Parkour City' The level in which was a team deathmatch map created on a square layout of 9 different skyscrapers with small bridges or passageways connecting each one to another.
 
 Once the mood-board had been created I then needed to create the layout of the map with node-mapping. Due to the nature of the game-mode the map would be required to be made symmetrical in order to remove any favouritism for either team.
 <img width="1484" height="838" alt="nodemap" src="https://github.com/user-attachments/assets/cfb97263-b398-44c5-afff-51d43373e433" />
