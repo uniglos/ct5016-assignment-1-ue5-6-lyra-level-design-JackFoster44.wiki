@@ -4,3 +4,4 @@ After playing some games for reference I decided on control points, this was due
 Once the mode had been completed I needed to create both an environment concept and a layout concept, both of which needed to fit together well so that the map could be self contained.
 
 The first step for my level design was to come up with a setting. After playing some games on a variety of different platforms and genres I decided on a more modern realistic setting with the setting of the map being contained between a number of skyscrapers in a city.
+[Level Design Moodboard](https://www.behance.net/gallery/238241445/Level-design-moodboard)
