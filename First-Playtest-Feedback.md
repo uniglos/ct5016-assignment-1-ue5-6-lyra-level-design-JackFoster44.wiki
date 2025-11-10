@@ -1,1 +1,2 @@
-During week 5 we submitted our initial levels for a playtest.
+During week 5 we submitted our initial levels for a playtest. Once my level had been played I received feedback in the form of a google docs.
+The reaction to my level was largely positive, with most of negative feedback being concentrated over a small group of issues. These issues mainly involved the inside section of the map and its issue with camping on top of stairs due to the camera angle allowing for the player to see down while remaining unseen themselves.
