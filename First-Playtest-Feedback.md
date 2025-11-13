@@ -6,4 +6,4 @@ Another one of the major issues was that the platforms were too easy to fall off
 
 The 3rd most mentioned issue was the use of invisible walls, this was mentioned in lecture but for purposes of testing I wanted to make certain areas unreachable so that the players would focus on the main parts that I needed testing. As a result all of the invisible walls have been removed.
 
-Finally a key issue among all of the levels was the prevalence of the one shot melee, in order to both balance my level as well as reduce the camping I decided to nerf the melee from 100 damage to 20. By doing this I hope players would rely on the weapons more.
+Finally a key issue among all of the levels was the prevalence of the one shot melee, in order to both balance my level as well as reduce the camping I decided to nerf the melee from 100 damage to 20. By doing this I hope players would rely on the weapons more as well as reduce the frustration of the melee in general.
