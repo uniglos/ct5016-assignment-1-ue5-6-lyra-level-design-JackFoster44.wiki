@@ -14,3 +14,8 @@ Before
 <img width="1519" height="854" alt="Side angle" src="https://github.com/user-attachments/assets/30b3cc82-2812-44bd-8e70-c143590ac5fe" />
 After
 <img width="2741" height="1223" alt="Top-&#39;crane&#39; angle" src="https://github.com/user-attachments/assets/8078e7d6-251a-40e3-a4f4-72402caa8250" />
+
+Before
+<img width="1516" height="850" alt="Inside" src="https://github.com/user-attachments/assets/63d99358-d029-4171-b0b2-0899ff0b8e77" />
+After
+<img width="2742" height="1222" alt="Inside-1" src="https://github.com/user-attachments/assets/c8041988-7372-496d-9b75-539c2b6b7234" />
