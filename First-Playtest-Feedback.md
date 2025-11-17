@@ -9,7 +9,9 @@ The 3rd most mentioned issue was the use of invisible walls, this was mentioned 
 Finally a key issue among all of the levels was the prevalence of the one shot melee, in order to both balance my level as well as reduce the camping I decided to nerf the melee from 100 damage to 20. By doing this I hope players would rely on the weapons more as well as reduce the frustration of the melee in general.
 
 I also decided to add a small amount of cover to the 'billboards' the cover was in the form of a few boxes this was to reduce the sightlines into the spawn rooms, spawn camping wasn't really a big issue with the feedback forms however with the changes to the weapons I decided to add them for player cover. 
+
 I also added a wall to the bases of the 'billboard' to once again add in some cover to the map as the initial layout of the bases was quite flat and empty.
+
 As a response to adding a second way into the middle point replaced the shotgun spawns with health spawns and moved the shotgun spawns into the middle floor, this was done as an incentive to going to the middle floor via the bottom floor.
 
 There were also other smaller changes made that I will highlight in the next page with visual evidence of the before and after of the changes
