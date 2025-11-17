@@ -2,7 +2,9 @@ During week 5 we submitted our initial levels for a playtest.
 Once my level had been played I received feedback in the form of a google docs.
 The reaction to my level was largely positive, with most of negative feedback being concentrated over a small group of issues. These issues mainly involved the inside section of the map and its issue with camping on top of stairs due to the camera angle allowing for the player to see down while remaining unseen themselves, as well as how easy it was to defend point B(the middle one). To change this I first decided to fix the glaring issue which was the 'campability' of the middle section, I did this by changing all of the middle parts of it to a glass texture which would allow for the attacking player to see if anybody was on top of the stairs. Secondly I decided to add more access to the top part of the point, I did this by removing the barrier above the point and expanding upon some of the lesser used buildings to add a jump pad that would take the player above the point, this would lessen the traffic on the stairs by creating an alternate entrance way.
 
+
 Another one of the major issues was that the platforms were too easy to fall off of, while this was intended for the structure of the map design and a key aspect of the concepted gameplay I can recognise that it would be annoying for some players, to combat this I added some small barriers to most of the thinner platforms coming from spawn, as well as the platforms around the 'billboards'. This ideally should help the players at least get back into actually playing the game before dying to falling off the map.
+
 
 The 3rd most mentioned issue was the use of invisible walls, this was mentioned in lecture but for purposes of testing I wanted to make certain areas unreachable so that the players would focus on the main parts that I needed testing. As a result all of the invisible walls have been removed.
 
