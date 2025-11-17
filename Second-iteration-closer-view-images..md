@@ -4,4 +4,4 @@
 <img width="2738" height="1219" alt="Crane-side" src="https://github.com/user-attachments/assets/3c3fd57b-756a-4782-9350-b7fdb3ec08be" />
 <img width="2744" height="1220" alt="Billboard-front angle" src="https://github.com/user-attachments/assets/2bc04d35-4f29-4257-aa97-aede3a95286f" />
 <img width="2745" height="1221" alt="Billboard-back angle" src="https://github.com/user-attachments/assets/704bae2a-2ec4-4a35-aa61-cc5344cf8a25" />
-<img width="2743" height="1223" alt="Spawn-crane front-side" src="https://github.com/user-attachments/assets/b717b16d-24d4-44af-ab67-1b938db6851c" />
+
