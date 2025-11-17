@@ -1,4 +1,5 @@
 After reviewing my responses I made what I believe to be suitable changes.
+
 Before
 <img width="1513" height="855" alt="outside" src="https://github.com/user-attachments/assets/ef771c7b-0b34-4013-9b5c-155f92dd1c6c" />
 After
