@@ -1,3 +1,5 @@
 After reviewing my responses I made what I believe to be suitable changes.
 <img width="1513" height="855" alt="outside" src="https://github.com/user-attachments/assets/ef771c7b-0b34-4013-9b5c-155f92dd1c6c" />
+Before
 <img width="2736" height="1222" alt="Top-side" src="https://github.com/user-attachments/assets/1dbe1788-6e63-435b-85d2-8d7daa2df93b" />
+After
