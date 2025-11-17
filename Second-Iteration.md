@@ -9,3 +9,8 @@ Before
 <img width="1519" height="858" alt="Top" src="https://github.com/user-attachments/assets/9c581951-0545-4749-a06a-79cb006420dc" />
 After
 <img width="2745" height="1222" alt="Top-Top" src="https://github.com/user-attachments/assets/0a71464a-35a9-4c09-94d1-562b6626a8f8" />
+
+Before
+<img width="1519" height="854" alt="Side angle" src="https://github.com/user-attachments/assets/30b3cc82-2812-44bd-8e70-c143590ac5fe" />
+After
+<img width="2741" height="1223" alt="Top-&#39;crane&#39; angle" src="https://github.com/user-attachments/assets/8078e7d6-251a-40e3-a4f4-72402caa8250" />
