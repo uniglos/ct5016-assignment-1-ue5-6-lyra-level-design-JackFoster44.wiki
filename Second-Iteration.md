@@ -20,4 +20,3 @@ Before
 After
 <img width="2742" height="1222" alt="Inside-1" src="https://github.com/user-attachments/assets/c8041988-7372-496d-9b75-539c2b6b7234" />
 
-<img width="3438" height="1223" alt="Bigger side" src="https://github.com/user-attachments/assets/cd0ad1b2-3cb5-45fc-a06b-287d70532fa6" />
