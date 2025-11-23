@@ -15,3 +15,5 @@ Another few responses mentioned the lack of both health and shotgun spawners. In
 
 Some more responses also mentioned a lack of accessibility to the raised part on the middle building, to solve this I added a jump pad to either side of the point so that the players can reach to top sections of the map. 
 <img width="1919" height="861" alt="Changes" src="https://github.com/user-attachments/assets/800feb8c-b20a-439e-9dd3-df33d8ed5ecc" />
+
+Largely most of the cohort were very positive about my level, meaning that there was very little in terms of changes to be made. This could be either my level being considered as 'good' or me simply not asking the correct amount or type of questions.
