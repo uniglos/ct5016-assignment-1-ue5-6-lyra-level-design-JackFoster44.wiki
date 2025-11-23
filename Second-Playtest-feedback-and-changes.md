@@ -7,3 +7,5 @@ Most of the changes that were made after the first playtest were all positively 
 After reading through the responses I decided to slightly tweak the weapons, the rifle and pistol in particular. What I decided to do was in response to the feedback was first slightly increase the fire-rate of the rifle and slightly decrease the damage to compensate for the faster speed. Secondly I decided to also decrease the damage of the pistol, but in return I decided to increase its ammo count and to also increase its rate of fire.
 
 Another few responses mentioned the lack of both health and shotgun spawners. In response to this I decided to add one shotgun spawner to the upper most point of the map above the middle point and added two health spawners one on each side of the 'crane' arm where the players can jump up.
+
+Some more responses also mentioned a lack of accessibility to the raised part on the middle building, to solve this I added a jump pad to either side of the point so that the players can reach to top sections of the map. 
