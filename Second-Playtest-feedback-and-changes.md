@@ -1,1 +1,2 @@
 During week 8 we submitted our levels again for a playtest. Once again after the playtest I received responses on a google docs form.
+Like last playtest the response to my level was largely positive with 62% of my peers rating in 8/10 or above and 89.6% rating it 7/10 or above.
