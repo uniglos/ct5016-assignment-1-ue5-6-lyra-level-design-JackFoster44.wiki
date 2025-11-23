@@ -14,3 +14,4 @@ After reading through the responses I decided to slightly tweak the weapons, the
 Another few responses mentioned the lack of both health and shotgun spawners. In response to this I decided to add one shotgun spawner to the upper most point of the map above the middle point and added two health spawners one on each side of the 'crane' arm where the players can jump up.
 
 Some more responses also mentioned a lack of accessibility to the raised part on the middle building, to solve this I added a jump pad to either side of the point so that the players can reach to top sections of the map. 
+<img width="1919" height="861" alt="Changes" src="https://github.com/user-attachments/assets/800feb8c-b20a-439e-9dd3-df33d8ed5ecc" />
