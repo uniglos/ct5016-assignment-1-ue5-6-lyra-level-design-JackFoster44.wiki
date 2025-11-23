@@ -1,1 +1,1 @@
-During week 8 we submitted our levels again for a playtest.
+During week 8 we submitted our levels again for a playtest. Once again after the playtest I received responses on a google docs form.
