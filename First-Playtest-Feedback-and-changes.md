@@ -17,3 +17,5 @@ I also added a wall to the bases of the 'billboard' to once again add in some co
 As a response to adding a second way into the middle point replaced the shotgun spawns with health spawns and moved the shotgun spawns into the middle floor, this was done as an incentive to going to the middle floor via the bottom floor.
 
 There were also other smaller changes made that I will highlight in the next page with visual evidence of the before and after of the changes
+
+Once I believed that I had made sufficient changes to my level I decided to add some background details in order to make my level feel more like a set of skyscrapers rather than just some big boxes in the sky. I did this by creating several fake skyscraper looking buildings around the main portion of my map, this would hopefully create the feel that my map is within a large city scape. The other thing I did was add a second layer of flooring with a tinted glass texture to create the illusion of height and distance to the floor.
