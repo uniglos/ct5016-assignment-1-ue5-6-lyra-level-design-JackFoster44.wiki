@@ -1,1 +1,0 @@
-Once I believed that I had sufficiently responded to my responses, I decided to make a few more extra changes to begin finalisation of my level. These changes being applying basic textures to all parts of the level and making small tweaks and visual improvements.
