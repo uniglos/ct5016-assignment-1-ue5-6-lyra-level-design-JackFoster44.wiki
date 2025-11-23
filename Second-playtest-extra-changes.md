@@ -1,1 +1,1 @@
-;
+After I made all of the adjustments that I believe I needed to make, I decided to continue on to my third and final iteration. To do so I updated the textures of the map to basic solid colours to make it look nicer and differentiate sections better.
