@@ -6,7 +6,7 @@ The reaction to my level was largely positive, with most of negative feedback be
 Another one of the major issues was that the platforms were too easy to fall off of, while this was intended for the structure of the map design and a key aspect of the concepted gameplay I can recognise that it would be annoying for some players, to combat this I added some small barriers to most of the thinner platforms coming from spawn, as well as the platforms around the 'billboards'. This ideally should help the players at least get back into actually playing the game before dying to falling off the map. I also decided to widen parts of the lower paths of the 'billboard' area.
 
 
-The 3rd most mentioned issue was the use of invisible walls, this was mentioned in lecture but for purposes of testing I wanted to make certain areas unreachable so that the players would focus on the main parts that I needed testing. As a result all of the invisible walls have been removed.
+The 3rd most mentioned issue was the use of invisible walls, this was mentioned in lecture but initially I placed some invisible walls in places that I didn't want players to reach, this was mainly areas of height as initially I didn't want players to have powerful vantage points.
 
 A key issue among all of the levels was the prevalence of the one shot melee, in order to both balance my level as well as reduce the camping I decided to nerf the melee from 100 damage to 20. By doing this I hope players would rely on the weapons more as well as reduce the frustration of the melee in general.
 
