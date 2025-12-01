@@ -10,3 +10,8 @@ I decided on the theming of my level after remembering a level from an old mobil
 Once the mood-board had been created I then needed to create the layout of the map with node-mapping. Due to the nature of the game-mode the map would be required to be made symmetrical in order to remove any favouritism for either team.
 <img width="1484" height="838" alt="nodemap" src="https://github.com/user-attachments/assets/cfb97263-b398-44c5-afff-51d43373e433" />
 I decided on this initial design as it would allow for both teams to be on a level playing field with neither team being too far away from any point at any time, as well as being able to both capture and contest each point in relatively fast speeds. As well as ensuring that the player is also never far away from any gunfights or action.
+
+![Drawing 1](https://github.com/user-attachments/assets/08e94ae0-74c0-4d40-a9d5-487eb311fc61)
+![Drawing 2](https://github.com/user-attachments/assets/67d78c6a-932c-4e55-8679-a6c0e66ec604)
+
+These are 2 of my initial concepting sketches on what i initially envisioned my level to look-like and how it would play-out
